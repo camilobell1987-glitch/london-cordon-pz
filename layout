@@ -1,0 +1,12 @@
+42/                       the mod as the game loads it
+  mod.info
+  media/maps/LondonCordon/  generated lots, map.info, spawnpoints.lua, worldmap
+  media/lua/                Cordon scripts (checkpoints, broadcasts)
+source/                   what you edit; the game never reads this
+  worlded/                .pzw project and cell .tmx files
+  buildings/              BuildingEd .tbx files, one per building
+  tiles/                  tile art (.png / .blend) and packed tilesheets
+  gis/                    QGIS project and exported bitmaps
+docs/                     notes, lore, faction plans
+
+Save your work into source/, regenerate into 42/, and commit both.
